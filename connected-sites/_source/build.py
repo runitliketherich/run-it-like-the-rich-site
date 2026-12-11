@@ -117,7 +117,8 @@ def header(key, mode):
             return ("/" if mode == "deploy" else "") + local[k] + (".html" if mode == "preview" else "")
         return url_for(k, mode)
     nav = "".join(
-        f'<a class="lnk" href="{href(k)}">{t}</a>' for k, t in links if k != key)
+        f'<a class="lnk" href="{href(k)}">{t}</a>' for k, t in links
+        if k != key and not (k == "exit" and key == "hub"))  # StoryBook Exit dropped; off Laura's site
     about_href = ("/about" if mode == "deploy" else "about.html")
     nav = f'<a class="lnk" href="{about_href}">About</a>' + nav if key == "hub" else nav
     if key == "riltr":
