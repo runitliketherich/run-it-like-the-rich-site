@@ -180,21 +180,19 @@ footer{padding-block:24px 44px;font-size:13px;color:var(--muted);border-top:1px 
         </div>
       </article>
       <article class="entry feature">
-        <div><p class="tag">ABC Starter</p><h3>Your plan, your HQ, and a year of support</h3><p class="for">For owners who want to do the work with their team, with me guiding it.</p></div>
+        <div><p class="tag">Turnkey Setup</p><h3>Virtual HQ CORE — Turnkey Setup</h3><p class="for">For owners who want the HQ set up and ready to use, then run it with their team.</p></div>
         <ul>
-          <li>Your step-by-step plan built from your ABC workbook answers</li>
-          <li>The Virtual HQ Google Sites template, ready to go</li>
-          <li>Your file system built in your Google Drive from the names you choose</li>
-          <li>A standard chart of accounts for your industry</li>
-          <li>A starter compliance calendar for your industry</li>
-          <li>A review call with me, plus 12 months of support and the full video library</li>
+          <li>Everything in Virtual HQ CORE Setup: the template in your Google account, Workspace email and security, your workbooks and File Room</li>
+          <li>Your business info loaded in, so your HQ is ready to use on day one</li>
+          <li>Custom Compliance Calendar reminders from a short Q&amp;A</li>
+          <li>4 hours of 1-on-1 time with Laura for setup or training</li>
+          <li>3 months of support</li>
         </ul>
         <div class="price">
-          <p class="amt">$1,500 <small>to start</small></p>
-          <p class="alt">then $150 / month for 12 months, or <b>$3,000 paid in full</b> (save $300)</p>
+          <p class="amt">$1,500 <small>one-time</small></p>
+          <p class="alt">Ready to use on day one. 3 months of support included.</p>
           <span class="limit" data-limit="starter"></span>
-          <a class="btn gold" data-link="starter" href="#book">Start with monthly</a>
-          <a class="btn" data-link="starterFull" href="#book">Pay in full</a>
+          <a class="btn gold" data-link="starter" href="#book">Get started</a>
         </div>
       </article>
       <article class="entry">
@@ -297,10 +295,10 @@ footer{padding-block:24px 44px;font-size:13px;color:var(--muted);border-top:1px 
 <script>
 (function(){
   // Paste each payment or booking link here. Empty links go to the booking section.
-  var LINKS = { call:"https://calendly.com/thehq-support/business-review", block5:"https://whop.com/run-it-like-the-rich/support-blocks-back-up-your-bookkeeper/", block10:"https://whop.com/run-it-like-the-rich/support-blocks-back-up-your-bookkeeper/", starter:"https://whop.com/run-it-like-the-rich/abc-starter-1-year-of-support/", starterFull:"mailto:support@thehq.online?subject=ABC%20Starter%20-%20pay%20in%20full%20invoice", deposit:"https://whop.com/run-it-like-the-rich/done-for-you-reset-deposit/" };
+  var LINKS = { call:"https://calendly.com/thehq-support/business-review", block5:"https://whop.com/run-it-like-the-rich/support-blocks-back-up-your-bookkeeper/", block10:"https://whop.com/run-it-like-the-rich/support-blocks-back-up-your-bookkeeper/", starter:"https://whop.com/checkout/plan_YA4GIR7wSZiIr/", starterFull:"mailto:support@thehq.online?subject=ABC%20Starter%20-%20pay%20in%20full%20invoice", deposit:"https://whop.com/run-it-like-the-rich/done-for-you-reset-deposit/" };
   // Fixed by New Year's spots (November–December): [open, total]
   var SPOTS = { dfy:[2,2], starter:[5,5], blocks:[6,6] };
-  var NAMES = { dfy:["Done-for-You Reset","Full projects with your team"], starter:["ABC Starter","Plans I review myself"], blocks:["Support Blocks","Teams I back up"] };
+  var NAMES = { dfy:["Done-for-You Reset","Full projects with your team"], starter:["Turnkey Setup","HQs set up each month"], blocks:["Support Blocks","Teams I back up"] };
 
   document.querySelectorAll("[data-link]").forEach(function(a){
     var u = LINKS[a.getAttribute("data-link")];
