@@ -1,7 +1,4 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false,
-  "rewrites": [
-    { "source": "/", "has": [{ "type": "host", "value": "partners.thehq.online" }], "destination": "/partners" }
-  ]
+  "trailingSlash": false
 }
