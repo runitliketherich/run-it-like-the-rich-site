@@ -287,6 +287,14 @@ def fill(body, key, mode):
     body = re.sub(r"\{\{URL:(\w+)(?:#(\w+))?\}\}", lambda m: url_for(m.group(1), mode, m.group(2) or ""), body)
     return body
 
+# Google Search Console URL-prefix verification tags (keep: removing un-verifies)
+GSC_VERIFY = {
+    "laurapoincot.com": "0cPScN9gsa90NC-P7faLuSUMmX3Zd_zzfp_yqX2o3RE",
+    "storybookexit.com": "8hhUZmgUz7KWba5AQROsd-9GydY62xIUfCfuhOqUCjM",
+    "trainthegaap.com": "h8o952imwUaH3sa9XNhZ0MKNJxh6XXjd35btryOZGWw",
+    "virtualhq.online": "dFk4qe9G-qpB5OhhWEAByCPM0z50W-Wd6I5GDK2rTVI",
+}
+
 def page(key, mode, standalone, raw=None, title=None, desc=None, path=""):
     s = BY_KEY[key]
     is_tool = raw is not None
@@ -309,6 +317,8 @@ def page(key, mode, standalone, raw=None, title=None, desc=None, path=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Oswald:wght@500;700&family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&display=swap">
 <style>{CSS}</style>'''
+    if mode == "deploy" and s[1] in GSC_VERIFY and path == "":
+        head += f'\n<meta name="google-site-verification" content="{GSC_VERIFY[s[1]]}">'
     if mode == "deploy":
         head += f'\n<link rel="canonical" href="https://{s[1]}/{path}">\n<meta property="og:title" content="{s[4]}">\n<meta property="og:description" content="{html.escape(s[5])}">'
     js = JS.replace("__CONFIG__", json.dumps(CONFIG))
