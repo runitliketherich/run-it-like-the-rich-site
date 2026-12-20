@@ -426,7 +426,7 @@ def tool_raw(tk):
 INFO_PAGES = {
     "products":       ("riltr", "Everything in one place", "The ABC Review, ABC Starter, Support Blocks, the Virtual HQ template, the Done-for-You Reset and the free checklists \u2014 every option and what it costs."),
     "about":          ("hub", "About Laura Poincot", "Twenty-seven years inside other people's books: financial system data repair, multi-entity accounting and exit-ready books."),
-    "virtual-hq":     ("riltr", "Virtual HQ", "One owner-controlled place to run the business from, built inside the Google Workspace you already pay for."),
+    "virtual-hq":     ("riltr", "Virtual HQ", "One owner-controlled place to run the business from, built on Google Sites, with your files in Google Drive, inside the Google Workspace you already pay for."),
     "train-the-gaap": ("riltr", "Train the GAAP", "Bookkeeper coaching that teaches GAAP and gives your bookkeeper someone in their corner."),
     "abc-review":     ("riltr", "The ABC Review", "Score your back office across Admin, Books and Compliance, and see where it stands."),
     "retire-from":    ("riltr", "Building the Business You Can Retire From", "The series on getting a business ready to hand over, sell or step back from."),
