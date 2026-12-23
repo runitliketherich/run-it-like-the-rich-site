@@ -135,7 +135,7 @@ def header(key, mode):
     return f'''{strip_html}
 <header class="top"><div class="wrap">
   <a class="home" href="{url_for(key, mode)}"><b>{home_name}</b><span>Run It Like the Rich</span></a>
-  {MAIN_NAV if key in ("hub", "riltr") else old_nav}
+  {MAIN_NAV if key in ("hub", "riltr", "gaap") else old_nav}
 </div></header>'''
 
 def footer(key, mode):

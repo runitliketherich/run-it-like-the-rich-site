@@ -3,7 +3,7 @@ TOOLS = {
  "exit-plan": {
   "site": "exit", "slug": "exit-plan",
   "title": "The Exit Plan Checklist",
-  "eyebrow": "StoryBook Exit · Free checklist",
+  "eyebrow": "Free checklist",
   "lead": "The work buyers will test, in the order it gets built. Check off what's already true. What's left is your exit plan.",
   "check_label": "Done",
   "bullets": ["Your exit goals, team and timeline", "The six areas buyers test", "What's done and what's left, in one list"],

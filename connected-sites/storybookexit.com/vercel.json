@@ -1,4 +1,16 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/exit-plan",
+      "destination": "https://runitliketherich.com/exit-plan",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "https://runitliketherich.com/retire-from",
+      "permanent": false
+    }
+  ]
 }
