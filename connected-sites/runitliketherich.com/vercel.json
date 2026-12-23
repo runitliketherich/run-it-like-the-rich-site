@@ -2,6 +2,21 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/", "has": [{ "type": "host", "value": "partners.thehq.online" }], "destination": "/partners", "permanent": false }
+    {
+      "source": "/new-year",
+      "destination": "https://core.thehq.online/pricing-services",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "partners.thehq.online"
+        }
+      ],
+      "destination": "/partners",
+      "permanent": false
+    }
   ]
 }

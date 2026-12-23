@@ -265,7 +265,7 @@ fieldset.sq legend .tag{align-self:flex-start;font-family:var(--sans);font-size:
 .band.calm::after{display:none}
 .band.calm::before{width:18%;right:-10%}
 
-/* HQ Club intake */
+/* setup intake */
 form.intake{display:grid;gap:20px}
 fieldset.isec{margin:0;border:1px solid var(--line);background:var(--cream);border-radius:var(--r-panel);padding:clamp(20px,3.5vw,32px);display:grid;gap:18px;min-width:0}
 fieldset.isec legend{float:left;width:100%;padding:0;display:flex;align-items:center;gap:12px;font-family:var(--serif);font-weight:700;font-size:22px;color:var(--navy)}
@@ -384,7 +384,7 @@ a.soc:hover{border-color:var(--navy);color:var(--navy)}
 .vid{border-radius:var(--r-panel);overflow:hidden;border:1.5px solid var(--line);background:#000;max-width:1000px}
 .vid video{display:block;width:100%;height:auto;aspect-ratio:16/9}
 
-/* HQ Club waitlist */
+/* sign-up */
 .waitlist{background:var(--cream);border:1.5px solid var(--gold);border-radius:var(--r-panel);padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;gap:20px}
 .wl-form{display:flex;flex-direction:column;gap:14px}
 .wl-form .btn{align-self:flex-start}
@@ -860,7 +860,7 @@ input:-webkit-autofill,input:-webkit-autofill:focus{
       <h3>The ABC Review: Admin, Books &amp; Compliance</h3>
       <p>A risk review. I go through your books, your filings and the systems they run on, and tell you what I find: accounts that don't reconcile, balances that don't tie to your return, audit flags, missed deductions and credits, renewal dates nobody is watching, and systems that aren't talking to each other. You get a written report and a priority fix list, in the order to do it.</p>
       <p>A lender, a buyer or an auditor will go looking for the same things. Better that you see them first.</p>
-      <p><b style="font-size:1.3em;color:#B3272D">$795</b></p>
+      <p><b style="font-size:1.3em;color:#B3272D">$789</b></p>
       <div class="foot"><a class="btn btn-gold" href="https://whop.com/run-it-like-the-rich/abc-review/">Book the review</a></div>
     </div>
     <div class="card">
@@ -893,11 +893,11 @@ input:-webkit-autofill,input:-webkit-autofill:focus{
       <div class="foot"><a class="btn btn-navy btn-sm" href="https://whop.com/run-it-like-the-rich/support-blocks-back-up-your-bookkeeper/">See how it works</a></div>
     </div>
     <div class="card">
-      <span class="tag">Template</span>
+      <span class="tag">Free</span>
       <h3>Virtual HQ Template</h3>
       <p>The Google Sites Virtual HQ, ready to drop into the Google Workspace you already pay for: the ABC file cabinet, the Owner's Desk, the compliance calendar and the front door, already built.</p>
-      <p><b style="font-size:1.15em;color:#0f2740">$250</b></p>
-      <div class="foot"><a class="btn btn-navy btn-sm" href="https://whop.com/run-it-like-the-rich/virtual-hq-template/">Get the template</a></div>
+      <p><b style="font-size:1.15em;color:#0f2740">Free</b></p>
+      <div class="foot"><a class="btn btn-navy btn-sm" href="https://core.thehq.online/free" target="_blank" rel="noopener">See everything you get free</a></div>
     </div>
     <div class="card">
       <span class="tag">Done for you</span>
@@ -1004,7 +1004,7 @@ input:-webkit-autofill,input:-webkit-autofill:focus{
   var form = document.getElementById('cf');
   function pick(){
     if(!form) return;
-    var map = {book:'Book a call', join:'HQ Club waitlist', fullservice:'Full-service options', message:'Quick question'};
+    var map = {book:'Book a call', join:'The HQ Circle', fullservice:'Full-service options', message:'Quick question'};
     var h = (location.hash || '').slice(1), want = map[h];
     if(!want) return;
     var r = form.querySelector('input[name="topic"][value="' + want + '"]');

@@ -20,7 +20,7 @@ CONFIG = {
     "phone": "",          # mobile for texts, e.g. "407-555-0123"
     "chatUrl": "",        # instant chat link, e.g. WhatsApp wa.me/1407..., Messenger m.me/..., or a live-chat page
     "bookingUrl": "https://calendly.com/thehq-support/business-review",
-    "joinUrl": "",        # HQ Club checkout / payment link
+    "joinUrl": "https://core.thehq.online/resources",  # The HQ Circle sign-up page on CORE
     # Every form on every site posts here. One Apps Script, one spreadsheet,
     # one tab per form type. See _source/../radar/lead-catcher-apps-script.gs
     "formCatcher": "https://script.google.com/macros/s/AKfycbx5KL4TPVBKPqiPIPQvIVYM-Ri819CEbT5kloJ3_enwWXv9SxBVECrlfzzIlWyu6rboAA/exec",
@@ -220,7 +220,7 @@ JS = r'''
   var form = document.getElementById('cf');
   function pick(){
     if(!form) return;
-    var map = {book:'Book a call', join:'HQ Club waitlist', fullservice:'Full-service options', message:'Quick question'};
+    var map = {book:'Book a call', join:'The HQ Circle', fullservice:'Full-service options', message:'Quick question'};
     var h = (location.hash || '').slice(1), want = map[h];
     if(!want) return;
     var r = form.querySelector('input[name="topic"][value="' + want + '"]');
