@@ -18,5 +18,20 @@
       "destination": "/partners",
       "permanent": false
     }
+  ],
+  "headers": [
+    {
+      "source": "/tmp-policy/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "https://sites.google.com"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
   ]
 }
