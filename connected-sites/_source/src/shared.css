@@ -52,7 +52,7 @@ p{margin:0}
 .top nav{display:flex;gap:20px;align-items:center}
 .top nav a.lnk{font-size:15px;font-weight:600;color:var(--mist);text-decoration:none}
 .top nav a.lnk:hover{color:var(--cream)}
-@media (max-width:820px){.top nav a.lnk{display:none}.top .home span{display:none}}
+@media (max-width:1040px){.top nav a.lnk{display:none}.top .home span{display:none}}
 
 /* navy banner with diagonal */
 .band{position:relative;background:var(--navy);color:var(--cream);overflow:hidden}

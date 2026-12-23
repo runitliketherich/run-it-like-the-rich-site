@@ -97,6 +97,8 @@ def url_for(key, mode, anchor=""):
 def link_attrs(href):
     return ' target="_blank" rel="noopener"' if href.startswith("http") else ""
 
+MAIN_NAV = '<nav aria-label="Main"><a class="lnk" href="https://thehq.online/" target="_blank" rel="noopener">Start Free</a><a class="lnk" href="https://brightair.thehq.online/home" target="_blank" rel="noopener">See the Demo</a><a class="lnk" href="https://core.thehq.online/pricing-services" target="_blank" rel="noopener">Prices</a><a class="lnk" href="https://runitliketherich.substack.com/" target="_blank" rel="noopener">Read</a><a class="lnk" href="https://laurapoincot.com/about">About Laura</a>\n  <a class="btn btn-gold btn-sm" href="https://calendly.com/thehq-support/business-review" target="_blank" rel="noopener">Book a free call</a></nav>'
+
 def header(key, mode):
     s = BY_KEY[key]
     join = CONFIG["substackUrl"]
@@ -128,11 +130,12 @@ def header(key, mode):
     home_name = "Laura Poincot" if key == "hub" else s[2]
     strip_html = (f'<div class="strip"><div class="wrap"><span>Our sites</span>{strip}</div></div>'
                   if len(SHOWN) > 1 else '')
+    old_nav = (f'<nav aria-label="Sites">{nav}<a class="lnk" href="{contact}">Talk</a>'
+               f'<a class="btn btn-gold btn-sm" href="{join}"{link_attrs(join)}>Free weekly letter</a></nav>')
     return f'''{strip_html}
 <header class="top"><div class="wrap">
   <a class="home" href="{url_for(key, mode)}"><b>{home_name}</b><span>Run It Like the Rich</span></a>
-  <nav aria-label="Sites">{nav}<a class="lnk" href="{contact}">Talk</a>
-  <a class="btn btn-gold btn-sm" href="{join}"{link_attrs(join)}>Free weekly letter</a></nav>
+  {MAIN_NAV if key in ("hub", "riltr") else old_nav}
 </div></header>'''
 
 def footer(key, mode):
