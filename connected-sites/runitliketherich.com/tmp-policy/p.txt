@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy</title>
+<!-- Privacy. One version for every site. From Laura's "Website Policies and Resource License" document, Dec 2026. -->
+<style>:root{--n:#14263F;--g:#A8821F;--r:#B3272D;--c:#FAF2E3;--l:#E6DFD2;--m:#4d5767}*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--n);font-family:Inter,Arial,sans-serif;line-height:1.55;font-size:17px}a{color:var(--r);font-weight:600}a:focus-visible{outline:3px solid var(--g);outline-offset:2px}.w{max-width:820px;margin:0 auto;padding:0 20px}
+.top{background:var(--n);color:#fff}.top .w{padding-top:34px;padding-bottom:30px}h1{font-size:38px;line-height:1.1;margin:0 0 10px}.top p{margin:0;font-size:18px;color:#dfe6ef}.top small{display:block;margin-top:12px;font-size:15px;color:#c3cddb}
+.sum{background:var(--c);border-radius:12px;padding:20px 24px;margin:28px 0 8px}.sum h2{margin:0 0 8px}.sum ul{margin:0}h2{font-size:23px;line-height:1.25;margin:32px 0 8px}p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}li{margin-bottom:7px}
+.end{border-top:1px solid var(--l);margin-top:34px;padding:22px 0 44px}.f{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px;font-weight:700;font-style:italic}.f img{height:36px}
+@media(max-width:700px){h1{font-size:31px}.sum{padding:18px 18px}}</style></head><body><div class="top"><div class="w"><h1>Privacy</h1><p>Your files. Your control.</p><small>In effect December 24, 2026. The same page covers all of our sites.</small></div></div><div class="w">
+<div class="sum"><h2>The short version</h2><ul>
+<li>When you make your own copy of our template or workbooks, it's yours. We can't see it unless you share it with us.</li>
+<li>We only get what you send us: a form, an email, a booking or a purchase.</li>
+<li>We don't sell your information.</li>
+<li>Want to see it, fix it or have it deleted? Email <a href="mailto:support@thehq.online" target="_blank" rel="noopener">support@thehq.online</a>.</li></ul>
+</div>
+<p style="margin-top:18px">"We" means Laura Poincot, who runs Run It Like the Rich, TheHQ.online, Virtual HQ, Train the GAAP and LauraPoincot.com. This page covers all of those sites, plus the Bright Air demo, our forms, our templates and our services.</p>
+
+<h2>Your copies belong to you</h2>
+<p>When you click "Make a copy," Google puts a new copy in your own Google Drive. We don't get a copy of what you type, and we don't get a notice when you use it. It doesn't give us a way into your Google account, your QuickBooks or anything else.</p>
+<p>There are three times we could see something:</p>
+<ul>
+<li>You share it with us. You can take that back any time in Google's Share settings.</li>
+<li>You hire us. We use the access you give us for that job. Remove it when the job is done.</li>
+<li>You fill in one of our forms. Those answers come to us.</li></ul>
+<p>Keep your copies set to Restricted, and check who has access every few months. Before you turn on a script or connect an app, check what it can see.</p>
+
+<h2>What we collect, and why</h2>
+<ul>
+<li><b>Forms and checklists:</b> your name, email, business and what you tell us, and your phone number if you give it. We use it to answer you, send what you asked for and keep you posted.</li>
+<li><b>Bookings:</b> your name, email, chosen time and any notes, so we can hold the call.</li>
+<li><b>Purchases:</b> your name, email and what you bought. The checkout company handles your card. We never see the full card number.</li>
+<li><b>Client work:</b> the records you choose to share, so we can do the job you hired us for.</li>
+<li><b>Site visits:</b> the companies that host our sites may log basic visit information, such as your device, your internet address and the pages you open.</li></ul>
+<p>Please don't send Social Security numbers, bank or card numbers, or passwords through our forms or by email. We won't ask for your passwords.</p>
+
+<h2>Cookies and tracking</h2>
+<p>We don't run ads or ad trackers on our sites. The companies that host our sites and play our videos may use their own cookies.</p>
+<p>Some of our checklists save your check marks, and the name and email you typed, in your own browser so you don't have to start over. Clearing your browser data erases them.</p>
+<p>When you click a referral link, the other company may use a cookie or a code in the link to know you came from us.</p>
+<p>You can block cookies in your browser. Some browsers send a "Do Not Track" signal. Our sites don't change when they get one, because we don't track you across other websites.</p>
+
+<h2>Who else handles it</h2>
+<p>We use other companies to run things, and each one has its own privacy policy: Google (sites, forms, email, files, videos and BrainIAC), Vercel (website hosting), Calendly (bookings), Whop (checkout) and Substack (our newsletter). Links to other sites follow those sites' rules, not ours.</p>
+<p>We share information with those companies so they can do their part, when you ask us to, to protect someone's rights or safety, if the business is ever sold, or when the law requires it. That's it. We don't sell your information, and we don't share it for targeted ads.</p>
+
+<h2>BrainIAC</h2>
+<p>BrainIAC runs on Google's NotebookLM. What you type goes to Google and is handled under Google's privacy rules. Don't type in private or client information.</p>
+
+<h2>Reviews, the HQ Circle and listings</h2>
+<p>If you send us a review, we only share it the way you told us we could. You can change your mind any time.</p>
+<p>If you ask to be listed, we show you your listing first. Nothing about you goes public until you say yes. You can ask us to take it down any time.</p>
+
+<h2>Email from us</h2>
+<p>You can stop our emails any time. Reply and say "stop," or use the unsubscribe link if there is one. We may still need to email you about something you bought or a job we're doing for you.</p>
+
+<h2>How long we keep it, and how we protect it</h2>
+<p>We keep information as long as we need it to help you, or as long as tax and business rules say we must. We limit who can get to it. No system is perfect, so we can't promise that nothing will ever go wrong. If something does, we'll tell you as the law requires.</p>
+
+<h2>Your choices</h2>
+<p>Email <a href="mailto:support@thehq.online" target="_blank" rel="noopener">support@thehq.online</a> to see what we have, fix it, get a copy of it or ask us to delete it. We'll do it unless the law says we have to keep it. We may ask a question first to make sure it's really you.</p>
+
+<h2>Children, and visitors outside the United States</h2>
+<p>This is for business owners and the people who work with them. It isn't for children under 13, and we don't knowingly collect their information. We're based in the United States, and your information may be handled here or wherever the companies above operate.</p>
+
+<h2>If this changes</h2>
+<p>We'll post the new version here with a new date at the top.</p>
+<div class="end"><p>Read the <a target="_blank" href="https://core.thehq.online/terms">Terms, Free License and Disclaimer</a>. Questions? Email <a href="mailto:support@thehq.online" target="_blank" rel="noopener">support@thehq.online</a>.</p><p>© 2026 Laura Poincot.</p><div class="f"><span>Keep it lean. Keep it clean.</span><img src="https://lh3.googleusercontent.com/d/18GPJaPZGF8niojb9x-B0r5yysGBPXqwu=w400" alt="Run it like the Rich"></div></div></div></body></html>
