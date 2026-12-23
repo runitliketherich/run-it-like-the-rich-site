@@ -158,7 +158,7 @@ def footer(key, mode):
   </div>
   <div class="signoff">
     <img class="mk" src="{MARK_GOLD}" alt="Run it like the Rich">
-    <p><b>Keep it lean. Keep it clean. Run it like the rich.</b><br>{CONFIG["email"]} · Orlando, Florida · © 2026 Laura Poincot</p>
+    <p><b>Keep it lean. Keep it clean. Run it like the rich.</b><br>{CONFIG["email"]} · Orlando, Florida · © 2026 Laura Poincot<br><a href="https://core.thehq.online/privacy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Privacy</a> · <a href="https://core.thehq.online/terms" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Terms, Free License and Disclaimer</a></p>
   </div>
 </div></footer>'''
 
