@@ -56,5 +56,16 @@
       "destination": "/coming-soon",
       "permanent": false
     }
+  ],
+  "headers": [
+    {
+      "source": "/m/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
   ]
 }
