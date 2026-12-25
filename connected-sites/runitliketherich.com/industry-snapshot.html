@@ -93,7 +93,7 @@ footer{background:var(--navy);color:#c9d3dd;padding:32px 0;font-size:15px}footer
     <label>Email<input name="email" type="email" autocomplete="email" required></label>
     <label>Business name (optional)<input name="business" autocomplete="organization"></label>
   </div>
-  <label class="opt"><input type="checkbox" name="opt" value="Wants the full Industry Benchmark Report"> I'd like to hear about the full Industry Benchmark Report (part of the ABC Review).</label>
+  <label class="opt"><input type="checkbox" name="opt" value="Wants the full Industry Benchmark Report"> I'd like to hear about the full Industry Benchmark Report (part of the ABC Business Review).</label>
   <p class="small muted">Your snapshot appears right below, whatever you tick. We don't sell or share your information.</p>
   <div><button class="btn btn-navy" type="submit">Show my snapshot</button></div>
 </form>
@@ -102,7 +102,7 @@ footer{background:var(--navy);color:#c9d3dd;padding:32px 0;font-size:15px}footer
 <section id="result" hidden><div class="wrap out" id="out"></div></section>
 
 <footer><div class="wrap">
-  <p><b style="color:var(--cream)">Run It Like the Rich</b> · <a href="/abc-review">ABC Review</a> · <a href="https://runitliketherich.substack.com/">Free weekly letter</a> · support@thehq.online</p>
+  <p><b style="color:var(--cream)">Run It Like the Rich</b> · <a href="/abc-review">Business Checkup</a> · <a href="https://runitliketherich.substack.com/">Free weekly letter</a> · support@thehq.online</p>
   <p class="small" style="margin-top:8px">This snapshot is general information drawn from public government sources. It isn't tax, legal or accounting advice for your specific business. Requirements depend on your activities, entity, industry and locations.</p>
 <p style="text-align:center;font-size:14px;margin:14px 0 0"><a href="https://core.thehq.online/privacy" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Privacy</a> · <a href="https://core.thehq.online/terms" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Terms, Free License and Disclaimer</a></p></div></footer>
 
@@ -202,7 +202,7 @@ function build(d){
     L("https://www.irs.gov/businesses/small-businesses-self-employed/audit-techniques-guides-atgs","All IRS Audit Techniques Guides")+": check whether there's one for your niche."])));
 
   h.push('<div class="offer"><p class="eyebrow" style="color:var(--gold)">Next steps</p><h2>Get the free ABC Business Systems Review Checklist</h2><p>Over 400 items across Admin, Books and Compliance, as an editable Google Sheet with how to check each one and why it matters. Subscribe to the free weekly letter and it’s in your welcome email.</p><p style="margin-top:16px"><a class="btn btn-gold" href="'+CHECKLIST+'" target="_blank" rel="noopener">Subscribe and get the checklist</a></p>'+
-   '<h2 style="margin-top:32px">Want the full Industry Benchmark Report?</h2><p>Your expense and margin ranges compared to your industry, owner pay for your role and state, a chart of accounts built for your industry, and the AI and marketing ideas that fit what you actually do. We put it together and review it with you as part of the ABC Review.</p><p style="margin-top:16px"><a class="btn btn-gold" href="/abc-review">See the ABC Review</a> <button class="btn btn-line" style="color:var(--cream);border-color:rgba(255,253,248,.55);margin-left:6px" onclick="window.print()">Print this snapshot</button></p></div>');
+   '<h2 style="margin-top:32px">Want the full Industry Benchmark Report?</h2><p>Your expense and margin ranges compared to your industry, owner pay for your role and state, a chart of accounts built for your industry, and the AI and marketing ideas that fit what you actually do. We put it together and review it with you as part of the ABC Business Review.</p><p style="margin-top:16px"><a class="btn btn-gold" href="https://core.thehq.online/pricing-services" target="_blank" rel="noopener">See the ABC Business Review</a> <button class="btn btn-line" style="color:var(--cream);border-color:rgba(255,253,248,.55);margin-left:6px" onclick="window.print()">Print this snapshot</button></p></div>');
   return h.join("");
 }
 function txt(d,k){var s=document.querySelector('[name='+k+']');return s.options[s.selectedIndex].text;}
