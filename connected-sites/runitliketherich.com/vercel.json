@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/start",
+      "destination": "https://core.thehq.online/pricing-services",
+      "permanent": false
+    },
+    {
       "source": "/new-year",
       "destination": "https://core.thehq.online/pricing-services",
       "permanent": false
