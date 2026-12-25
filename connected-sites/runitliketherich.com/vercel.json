@@ -17,6 +17,39 @@
       ],
       "destination": "/partners",
       "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "circle.thehq.online"
+        }
+      ],
+      "destination": "/coming-soon",
+      "permanent": false
+    },
+    {
+      "source": "/coming_soon",
+      "has": [
+        {
+          "type": "host",
+          "value": "circle.thehq.online"
+        }
+      ],
+      "destination": "/coming-soon",
+      "permanent": false
+    },
+    {
+      "source": "/Coming_Soon",
+      "has": [
+        {
+          "type": "host",
+          "value": "circle.thehq.online"
+        }
+      ],
+      "destination": "/coming-soon",
+      "permanent": false
     }
   ]
 }
