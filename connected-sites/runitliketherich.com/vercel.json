@@ -3,6 +3,11 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/playbook",
+      "destination": "/Substack",
+      "permanent": true
+    },
+    {
       "source": "/start",
       "destination": "https://core.thehq.online/pricing-services",
       "permanent": false

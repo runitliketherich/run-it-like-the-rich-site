@@ -135,3 +135,33 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', add);
   else add();
 })();
+
+// Homepage presentation enhancement: moves the existing public author biography into the hero.
+// Scoped to the homepage; leaves the shared print and download behavior untouched.
+(function () {
+  function arrangeHomepage() {
+    if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+    var grid = document.querySelector('main .band.hero .hero-grid');
+    var section = document.querySelector('main .photo-band');
+    var figure = section && section.querySelector('figure.whois');
+    if (!grid || !figure || grid.querySelector('.home-author')) return;
+    var css = document.createElement('style');
+    css.textContent = '.hero-grid.home-author-hero{display:grid!important;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)!important;align-items:center!important;gap:clamp(22px,3vw,40px)!important}.hero-grid.home-author-hero .home-author{display:flex!important;flex-direction:column;gap:14px!important;margin:0!important;min-width:0;text-align:left}.home-author img{width:100%!important;height:auto!important;object-fit:contain;border:1px solid #dde3e8;border-radius:8px}.home-author figcaption{color:#3a4752!important;font-size:17px!important;line-height:1.5!important}.home-author figcaption b{font-size:22px!important;color:#0f2740!important;margin-bottom:4px!important}.hero-substack-link{font-size:15px;font-weight:700;text-decoration-color:#d2a452;text-underline-offset:4px;align-self:flex-start;color:#10243d!important}@media(max-width:900px){.hero-grid.home-author-hero{grid-template-columns:1fr!important;gap:24px!important}.hero-grid.home-author-hero .home-author{margin:0!important;max-width:600px}}';
+    document.head.appendChild(css);
+    grid.classList.add('home-author-hero');
+    figure.classList.add('home-author');
+    grid.appendChild(figure);
+    section.remove();
+    var nav = document.querySelector('header.top nav');
+    if(nav){
+      var read = Array.from(nav.querySelectorAll('a')).find(function(a){return a.textContent.trim()==='Read' && a.href.indexOf('runitliketherich.substack.com')!==-1;});
+      if(read){read.textContent='Substack';read.href='/Substack';read.removeAttribute('target');read.removeAttribute('rel');}
+    }
+    var intro=grid.querySelector('.stack-lg');
+    if(intro && !intro.querySelector('.hero-substack-link')){
+      var link=document.createElement('a');link.href='/Substack';link.textContent='Read our latest Substack posts and Notes →';link.className='hero-substack-link';intro.appendChild(link);
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',arrangeHomepage);
+  else arrangeHomepage();
+})();
