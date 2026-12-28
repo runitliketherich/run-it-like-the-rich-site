@@ -322,6 +322,8 @@ def page(key, mode, standalone, raw=None, title=None, desc=None, path=""):
 <style>{CSS}</style>'''
     if mode == "deploy" and s[1] in GSC_VERIFY and path == "":
         head += f'\n<meta name="google-site-verification" content="{GSC_VERIFY[s[1]]}">'
+    if mode == "deploy" and s[1] == "runitliketherich.com":
+        head += '\n<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#10243d">'
     if mode == "deploy":
         head += f'\n<link rel="canonical" href="https://{s[1]}/{path}">\n<meta property="og:title" content="{s[4]}">\n<meta property="og:description" content="{html.escape(s[5])}">'
     js = JS.replace("__CONFIG__", json.dumps(CONFIG))
@@ -464,7 +466,7 @@ def main():
             PDFJS = '<script src="/pdf.js" defer></script>\n</body>'
             (out / "clean-start.html").write_text((SRC / "clean-start.html").read_text().replace("</body>", PDFJS, 1))
             (out / "ask.html").write_text((SRC / "ask.html").read_text().replace("</body>", PDFJS, 1))
-            for f in ("proactive-bookkeeper-checklist.pdf", "radar.html"):
+            for f in ("proactive-bookkeeper-checklist.pdf", "radar.html", "favicon.ico", "favicon-32.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "site.webmanifest"):
                 shutil.copy(SRC / f, out / f)
             for m in ("laura-abc-framework.jpg", "ninetys-office.jpg"):
                 src_m = SRC / "media" / m
